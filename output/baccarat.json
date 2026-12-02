@@ -1,30 +1,30 @@
 [
   {
     "id": 54120002,
-    "latitude": "4845803",
-    "longitude": "674080",
+    "latitude": "4845800",
+    "longitude": "674100",
     "cp": "54120",
     "pop": "R",
     "adresse": "16 Rue Sainte-Catherine",
     "ville": "Baccarat",
-    "horaires": null,
-    "services": "{\"service\": [\"Toilettes publiques\", \"DAB (Distributeur automatique de billets)\", \"Carburant additivé\", \"Station de gonflage\", \"Piste poids lourds\"]}",
+    "horaires": "{\"@automate-24-24\": \"1\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"\", \"horaire\": [{\"@ouverture\": \"07.30\", \"@fermeture\": \"12.00\"}, {\"@ouverture\": \"13.45\", \"@fermeture\": \"18.15\"}]}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"\", \"horaire\": [{\"@ouverture\": \"07.30\", \"@fermeture\": \"12.00\"}, {\"@ouverture\": \"13.45\", \"@fermeture\": \"18.15\"}]}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"\", \"horaire\": [{\"@ouverture\": \"07.30\", \"@fermeture\": \"12.00\"}, {\"@ouverture\": \"13.45\", \"@fermeture\": \"18.15\"}]}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"\", \"horaire\": [{\"@ouverture\": \"07.30\", \"@fermeture\": \"12.00\"}, {\"@ouverture\": \"13.45\", \"@fermeture\": \"18.15\"}]}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"\", \"horaire\": [{\"@ouverture\": \"07.30\", \"@fermeture\": \"12.00\"}, {\"@ouverture\": \"13.45\", \"@fermeture\": \"18.15\"}]}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"12.00\"}}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"\"}]}",
+    "services": "{\"service\": [\"Toilettes publiques\", \"Carburant additivé\", \"Station de gonflage\", \"Piste poids lourds\", \"Automate CB 24/24\"]}",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-02 17:58:12\", \"@valeur\": \"2.030\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-11-12 09:42:09\", \"@valeur\": \"0.946\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-02 17:58:12\", \"@valeur\": \"1.980\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-11-30 08:06:30\", \"@valeur\": \"1.990\"}]",
     "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2018-08-21 08:31:44\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-08-28 18:35:23\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-01 07:11:11\", \"@valeur\": \"2.029\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-11-12 09:42:09\", \"@valeur\": \"0.946\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-01 07:10:45\", \"@valeur\": \"1.977\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-11-30 08:06:30\", \"@valeur\": \"1.990\"}]",
     "geom": {
-      "lon": 6.7408,
-      "lat": 48.45803
+      "lon": 6.741,
+      "lat": 48.458
     },
-    "gazole_maj": "2026-12-01T08:11:11+01:00",
-    "gazole_prix": 2.029,
+    "gazole_maj": "2026-12-02T18:58:12+01:00",
+    "gazole_prix": 2.03,
     "sp95_maj": null,
     "sp95_prix": null,
     "e85_maj": "2026-11-12T10:42:09+01:00",
     "e85_prix": 0.946,
     "gplc_maj": null,
     "gplc_prix": null,
-    "e10_maj": "2026-12-01T08:10:45+01:00",
-    "e10_prix": 1.977,
+    "e10_maj": "2026-12-02T18:58:12+01:00",
+    "e10_prix": 1.98,
     "sp98_maj": "2026-11-30T09:06:30+01:00",
     "sp98_prix": 1.99,
     "e10_rupture_debut": null,
@@ -51,18 +51,18 @@
     ],
     "carburants_rupture_temporaire": null,
     "carburants_rupture_definitive": "SP95;GPLc",
-    "horaires_automate_24_24": "Non",
+    "horaires_automate_24_24": "Oui",
     "services_service": [
       "Toilettes publiques",
-      "DAB (Distributeur automatique de billets)",
       "Carburant additivé",
       "Station de gonflage",
-      "Piste poids lourds"
+      "Piste poids lourds",
+      "Automate CB 24/24"
     ],
     "departement": "Meurthe-et-Moselle",
     "code_departement": "54",
     "region": "Grand Est",
     "code_region": "44",
-    "horaires_jour": null
+    "horaires_jour": "Automate-24-24, Lundi 07.30-12.00 et 13.45-18.15, Mardi 07.30-12.00 et 13.45-18.15, Mercredi 07.30-12.00 et 13.45-18.15, Jeudi 07.30-12.00 et 13.45-18.15, Vendredi 07.30-12.00 et 13.45-18.15, Samedi08.00-12.00, Dimanche"
   }
 ]
