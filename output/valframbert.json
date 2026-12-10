@@ -9,28 +9,28 @@
     "ville": "Valframbert",
     "horaires": null,
     "services": "{\"service\": [\"Aire de camping-cars\", \"DAB (Distributeur automatique de billets)\", \"Boutique alimentaire\", \"Boutique non alimentaire\", \"Carburant additivé\", \"Douches\", \"Espace bébé\", \"Piste poids lourds\", \"Restauration à emporter\", \"Restauration sur place\", \"Station de gonflage\", \"Toilettes publiques\"]}",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-09 00:01:00\", \"@valeur\": \"2.208\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-09 00:01:00\", \"@valeur\": \"1.059\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@maj\": \"2026-12-09 08:21:40\", \"@valeur\": \"1.179\"}]",
-    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2026-10-26 18:16:30\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2026-12-09 08:56:31\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@debut\": \"2026-12-09 08:56:31\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-10 00:01:00\", \"@valeur\": \"2.198\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-10 00:01:00\", \"@valeur\": \"1.059\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@maj\": \"2026-12-10 08:16:58\", \"@valeur\": \"1.159\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-10 00:01:00\", \"@valeur\": \"1.990\"}]",
+    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2026-10-26 18:16:30\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2026-12-09 08:56:31\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
     "geom": {
       "lon": 0.12705878900904,
       "lat": 48.456738391763
     },
-    "gazole_maj": "2026-12-09T01:01:00+01:00",
-    "gazole_prix": 2.208,
+    "gazole_maj": "2026-12-10T01:01:00+01:00",
+    "gazole_prix": 2.198,
     "sp95_maj": null,
     "sp95_prix": null,
-    "e85_maj": "2026-12-09T01:01:00+01:00",
+    "e85_maj": "2026-12-10T01:01:00+01:00",
     "e85_prix": 1.059,
-    "gplc_maj": "2026-12-09T09:21:40+01:00",
-    "gplc_prix": 1.179,
+    "gplc_maj": "2026-12-10T09:16:58+01:00",
+    "gplc_prix": 1.159,
     "e10_maj": null,
     "e10_prix": null,
-    "sp98_maj": null,
-    "sp98_prix": null,
+    "sp98_maj": "2026-12-10T01:01:00+01:00",
+    "sp98_prix": 1.99,
     "e10_rupture_debut": "2026-12-09T09:56:31+01:00",
     "e10_rupture_type": "temporaire",
-    "sp98_rupture_debut": "2026-12-09T09:56:31+01:00",
-    "sp98_rupture_type": "temporaire",
+    "sp98_rupture_debut": null,
+    "sp98_rupture_type": null,
     "sp95_rupture_debut": "2026-10-26T19:16:30+01:00",
     "sp95_rupture_type": "temporaire",
     "e85_rupture_debut": null,
@@ -42,14 +42,14 @@
     "carburants_disponibles": [
       "Gazole",
       "E85",
-      "GPLc"
+      "GPLc",
+      "SP98"
     ],
     "carburants_indisponibles": [
       "SP95",
-      "E10",
-      "SP98"
+      "E10"
     ],
-    "carburants_rupture_temporaire": "SP95;E10;SP98",
+    "carburants_rupture_temporaire": "SP95;E10",
     "carburants_rupture_definitive": null,
     "horaires_automate_24_24": "Non",
     "services_service": [
