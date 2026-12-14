@@ -75,15 +75,15 @@
     "ville": "Genlis",
     "horaires": "{\"@automate-24-24\": \"1\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"1\"}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"1\"}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"1\"}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"1\"}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"1\"}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"1\"}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"1\"}]}",
     "services": "{\"service\": [\"Carburant additivé\", \"Piste poids lourds\", \"Lavage automatique\", \"Station de gonflage\", \"Automate CB 24/24\", \"Boutique alimentaire\", \"Boutique non alimentaire\", \"Toilettes publiques\"]}",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-11 07:27:42\", \"@valeur\": \"2.036\"}, {\"@nom\": \"SP95\", \"@id\": \"2\", \"@maj\": \"2026-12-11 07:27:43\", \"@valeur\": \"1.973\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-11 07:27:43\", \"@valeur\": \"1.990\"}]",
-    "rupture": "[{\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-12-27 06:19:10\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2023-03-30 13:29:59\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2026-03-12 07:59:02\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
+    "prix": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@maj\": \"2026-12-14 07:43:31\", \"@valeur\": \"1.973\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-14 07:43:31\", \"@valeur\": \"1.990\"}]",
+    "rupture": "[{\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-12-27 06:19:10\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2023-03-30 13:29:59\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2026-03-12 07:59:02\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"Gazole\", \"@id\": \"1\", \"@debut\": \"2026-12-14 14:49:57\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
     "geom": {
       "lon": 5.204,
       "lat": 47.245
     },
-    "gazole_maj": "2026-12-11T08:27:42+01:00",
-    "gazole_prix": 2.036,
-    "sp95_maj": "2026-12-11T08:27:43+01:00",
+    "gazole_maj": null,
+    "gazole_prix": null,
+    "sp95_maj": "2026-12-14T08:43:31+01:00",
     "sp95_prix": 1.973,
     "e85_maj": null,
     "e85_prix": null,
@@ -91,7 +91,7 @@
     "gplc_prix": null,
     "e10_maj": null,
     "e10_prix": null,
-    "sp98_maj": "2026-12-11T08:27:43+01:00",
+    "sp98_maj": "2026-12-14T08:43:31+01:00",
     "sp98_prix": 1.99,
     "e10_rupture_debut": "2023-03-30T15:29:59+02:00",
     "e10_rupture_type": "definitive",
@@ -103,19 +103,19 @@
     "e85_rupture_type": "definitive",
     "gplc_rupture_debut": "2018-12-27T07:19:10+01:00",
     "gplc_rupture_type": "definitive",
-    "gazole_rupture_debut": null,
-    "gazole_rupture_type": null,
+    "gazole_rupture_debut": "2026-12-14T15:49:57+01:00",
+    "gazole_rupture_type": "temporaire",
     "carburants_disponibles": [
-      "Gazole",
       "SP95",
       "SP98"
     ],
     "carburants_indisponibles": [
+      "Gazole",
       "E85",
       "GPLc",
       "E10"
     ],
-    "carburants_rupture_temporaire": null,
+    "carburants_rupture_temporaire": "Gazole",
     "carburants_rupture_definitive": "E85;GPLc;E10",
     "horaires_automate_24_24": "Oui",
     "services_service": [

@@ -61,23 +61,23 @@
   },
   {
     "id": 76580002,
-    "latitude": "4948334",
-    "longitude": "80673",
+    "latitude": "4948300",
+    "longitude": "80700",
     "cp": "76580",
     "pop": "R",
     "adresse": "35 RUE DENIS PAPIN",
     "ville": "Le Trait",
-    "horaires": "{\"@automate-24-24\": \"\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"\"}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"\"}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"\"}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"\"}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"\"}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"\"}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"\"}]}",
-    "services": "{\"service\": [\"DAB (Distributeur automatique de billets)\", \"Vente de gaz domestique (Butane, Propane)\", \"Piste poids lourds\"]}",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-11-26 14:43:21\", \"@valeur\": \"1.999\"}, {\"@nom\": \"SP95\", \"@id\": \"2\", \"@maj\": \"2026-11-26 14:43:22\", \"@valeur\": \"1.944\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-11-26 14:43:22\", \"@valeur\": \"1.999\"}]",
+    "horaires": "{\"@automate-24-24\": \"1\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"\"}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"\"}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"\"}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"\"}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"\"}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"\"}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"\"}]}",
+    "services": "{\"service\": [\"Vente de gaz domestique (Butane, Propane)\", \"Automate CB 24/24\", \"Bornes électriques\", \"Relais colis\", \"Station de gonflage\"]}",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-14 07:00:21\", \"@valeur\": \"1.999\"}, {\"@nom\": \"SP95\", \"@id\": \"2\", \"@maj\": \"2026-12-14 07:00:21\", \"@valeur\": \"1.944\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-14 07:00:21\", \"@valeur\": \"1.999\"}]",
     "rupture": "[{\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2018-06-11 16:07:22\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-06-11 16:07:23\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2024-03-05 13:16:18\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
     "geom": {
-      "lon": 0.80673,
-      "lat": 49.48334
+      "lon": 0.807,
+      "lat": 49.483
     },
-    "gazole_maj": "2026-11-26T15:43:21+01:00",
+    "gazole_maj": "2026-12-14T08:00:21+01:00",
     "gazole_prix": 1.999,
-    "sp95_maj": "2026-11-26T15:43:22+01:00",
+    "sp95_maj": "2026-12-14T08:00:21+01:00",
     "sp95_prix": 1.944,
     "e85_maj": null,
     "e85_prix": null,
@@ -85,7 +85,7 @@
     "gplc_prix": null,
     "e10_maj": null,
     "e10_prix": null,
-    "sp98_maj": "2026-11-26T15:43:22+01:00",
+    "sp98_maj": "2026-12-14T08:00:21+01:00",
     "sp98_prix": 1.999,
     "e10_rupture_debut": "2024-03-05T14:16:18+01:00",
     "e10_rupture_type": "definitive",
@@ -111,16 +111,18 @@
     ],
     "carburants_rupture_temporaire": null,
     "carburants_rupture_definitive": "E85;GPLc;E10",
-    "horaires_automate_24_24": "Non",
+    "horaires_automate_24_24": "Oui",
     "services_service": [
-      "DAB (Distributeur automatique de billets)",
       "Vente de gaz domestique (Butane, Propane)",
-      "Piste poids lourds"
+      "Automate CB 24/24",
+      "Bornes électriques",
+      "Relais colis",
+      "Station de gonflage"
     ],
     "departement": "Seine-Maritime",
     "code_departement": "76",
     "region": "Normandie",
     "code_region": "28",
-    "horaires_jour": null
+    "horaires_jour": "Automate-24-24"
   }
 ]
