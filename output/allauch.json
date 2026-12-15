@@ -9,22 +9,22 @@
     "ville": "Allauch",
     "horaires": null,
     "services": "{\"service\": [\"Boutique non alimentaire\", \"Vente de fioul domestique\", \"Carburant additivé\", \"Lavage manuel\", \"Station de gonflage\", \"Services réparation / entretien\", \"Piste poids lourds\", \"Vente de gaz domestique (Butane, Propane)\"]}",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-12 07:23:11\", \"@valeur\": \"2.045\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-12 07:23:12\", \"@valeur\": \"1.974\"}]",
+    "prix": "{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-15 06:19:17\", \"@valeur\": \"2.025\"}",
     "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2017-09-22 19:18:03\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2017-09-22 19:18:03\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2026-08-06 07:05:20\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
     "geom": {
       "lon": 5.48618920788,
       "lat": 43.3313407651
     },
-    "gazole_maj": "2026-12-12T08:23:11+01:00",
-    "gazole_prix": 2.045,
+    "gazole_maj": "2026-12-15T07:19:17+01:00",
+    "gazole_prix": 2.025,
     "sp95_maj": null,
     "sp95_prix": null,
     "e85_maj": null,
     "e85_prix": null,
     "gplc_maj": null,
     "gplc_prix": null,
-    "e10_maj": "2026-12-12T08:23:12+01:00",
-    "e10_prix": 1.974,
+    "e10_maj": null,
+    "e10_prix": null,
     "sp98_maj": null,
     "sp98_prix": null,
     "e10_rupture_debut": null,
@@ -40,13 +40,13 @@
     "gazole_rupture_debut": null,
     "gazole_rupture_type": null,
     "carburants_disponibles": [
-      "Gazole",
-      "E10"
+      "Gazole"
     ],
     "carburants_indisponibles": [
       "SP95",
       "E85",
       "GPLc",
+      "E10",
       "SP98"
     ],
     "carburants_rupture_temporaire": null,
