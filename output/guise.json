@@ -71,14 +71,14 @@
     "ville": "Guise",
     "horaires": null,
     "services": "{\"service\": [\"DAB (Distributeur automatique de billets)\", \"Vente de gaz domestique (Butane, Propane)\", \"Lavage manuel\", \"Restauration à emporter\", \"Piste poids lourds\", \"Laverie\", \"Location de véhicule\"]}",
-    "prix": "[{\"@nom\": \"GPLc\", \"@id\": \"4\", \"@maj\": \"2026-09-04 09:13:33\", \"@valeur\": \"1.079\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-14 09:07:43\", \"@valeur\": \"1.820\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-09 08:30:00\", \"@valeur\": \"1.930\"}]",
-    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2017-08-31 23:18:19\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2017-08-31 23:18:19\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"Gazole\", \"@id\": \"1\", \"@debut\": \"2026-12-15 19:27:11\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-16 06:07:06\", \"@valeur\": \"1.834\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@maj\": \"2026-09-04 09:13:33\", \"@valeur\": \"1.079\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-14 09:07:43\", \"@valeur\": \"1.820\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-09 08:30:00\", \"@valeur\": \"1.930\"}]",
+    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2017-08-31 23:18:19\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2017-08-31 23:18:19\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
     "geom": {
       "lon": 3.63841,
       "lat": 49.90249
     },
-    "gazole_maj": null,
-    "gazole_prix": null,
+    "gazole_maj": "2026-12-16T07:07:06+01:00",
+    "gazole_prix": 1.834,
     "sp95_maj": null,
     "sp95_prix": null,
     "e85_maj": null,
@@ -99,19 +99,19 @@
     "e85_rupture_type": "definitive",
     "gplc_rupture_debut": null,
     "gplc_rupture_type": null,
-    "gazole_rupture_debut": "2026-12-15T20:27:11+01:00",
-    "gazole_rupture_type": "temporaire",
+    "gazole_rupture_debut": null,
+    "gazole_rupture_type": null,
     "carburants_disponibles": [
+      "Gazole",
       "GPLc",
       "E10",
       "SP98"
     ],
     "carburants_indisponibles": [
-      "Gazole",
       "SP95",
       "E85"
     ],
-    "carburants_rupture_temporaire": "Gazole",
+    "carburants_rupture_temporaire": null,
     "carburants_rupture_definitive": "SP95;E85",
     "horaires_automate_24_24": "Non",
     "services_service": [
