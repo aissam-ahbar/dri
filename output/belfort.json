@@ -10,7 +10,7 @@
     "horaires": "{\"@automate-24-24\": \"\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"18.00\"}}]}",
     "services": "{\"service\": [\"Vente d'additifs carburants\", \"Wifi\", \"Boutique alimentaire\", \"Boutique non alimentaire\", \"Carburant additivé\", \"Piste poids lourds\", \"Station de gonflage\", \"Vente de gaz domestique (Butane, Propane)\", \"Toilettes publiques\"]}",
     "prix": null,
-    "rupture": "[{\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2018-01-25 08:40:26\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2024-05-02 11:35:26\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2026-05-28 16:53:23\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"Gazole\", \"@id\": \"1\", \"@debut\": \"2026-12-19 18:34:27\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2026-12-19 18:34:27\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@debut\": \"2026-12-19 18:34:27\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
+    "rupture": "[{\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2018-01-25 08:40:26\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2024-05-02 11:35:26\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2026-05-28 16:53:23\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"Gazole\", \"@id\": \"1\", \"@debut\": \"2026-12-20 13:33:26\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2026-12-20 15:17:13\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@debut\": \"2026-12-20 17:43:11\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
     "geom": {
       "lon": 6.838,
       "lat": 47.636
@@ -27,9 +27,9 @@
     "e10_prix": null,
     "sp98_maj": null,
     "sp98_prix": null,
-    "e10_rupture_debut": "2026-12-19T19:34:27+01:00",
+    "e10_rupture_debut": "2026-12-20T16:17:13+01:00",
     "e10_rupture_type": "temporaire",
-    "sp98_rupture_debut": "2026-12-19T19:34:27+01:00",
+    "sp98_rupture_debut": "2026-12-20T18:43:11+01:00",
     "sp98_rupture_type": "temporaire",
     "sp95_rupture_debut": "2026-05-28T18:53:23+02:00",
     "sp95_rupture_type": "temporaire",
@@ -37,7 +37,7 @@
     "e85_rupture_type": "definitive",
     "gplc_rupture_debut": "2024-05-02T13:35:26+02:00",
     "gplc_rupture_type": "definitive",
-    "gazole_rupture_debut": "2026-12-19T19:34:27+01:00",
+    "gazole_rupture_debut": "2026-12-20T14:33:26+01:00",
     "gazole_rupture_type": "temporaire",
     "carburants_disponibles": null,
     "carburants_indisponibles": null,
@@ -267,8 +267,8 @@
     "ville": "Belfort",
     "horaires": "{\"@automate-24-24\": \"\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"20.00\"}}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"20.00\"}}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"20.00\"}}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"20.00\"}}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"20.00\"}}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"20.00\"}}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"20.00\"}}]}",
     "services": "{\"service\": [\"Boutique alimentaire\", \"Carburant additivé\", \"Piste poids lourds\", \"Vente de gaz domestique (Butane, Propane)\", \"Boutique non alimentaire\", \"Vente d'additifs carburants\", \"Wifi\", \"Station de gonflage\"]}",
-    "prix": "[{\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-20 00:01:00\", \"@valeur\": \"0.953\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-20 00:01:00\", \"@valeur\": \"1.978\"}]",
-    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2018-10-09 10:03:38\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-10-09 10:03:39\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"Gazole\", \"@id\": \"1\", \"@debut\": \"2026-12-19 18:12:39\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2026-12-19 18:12:39\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
+    "prix": "{\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-21 00:01:00\", \"@valeur\": \"0.953\"}",
+    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2018-10-09 10:03:38\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-10-09 10:03:39\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"Gazole\", \"@id\": \"1\", \"@debut\": \"2026-12-19 18:12:39\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@debut\": \"2026-12-19 18:12:39\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@debut\": \"2026-12-20 10:58:42\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
     "geom": {
       "lon": 6.86,
       "lat": 47.626
@@ -277,18 +277,18 @@
     "gazole_prix": null,
     "sp95_maj": null,
     "sp95_prix": null,
-    "e85_maj": "2026-12-20T01:01:00+01:00",
+    "e85_maj": "2026-12-21T01:01:00+01:00",
     "e85_prix": 0.953,
     "gplc_maj": null,
     "gplc_prix": null,
     "e10_maj": null,
     "e10_prix": null,
-    "sp98_maj": "2026-12-20T01:01:00+01:00",
-    "sp98_prix": 1.978,
+    "sp98_maj": null,
+    "sp98_prix": null,
     "e10_rupture_debut": "2026-12-19T19:12:39+01:00",
     "e10_rupture_type": "temporaire",
-    "sp98_rupture_debut": null,
-    "sp98_rupture_type": null,
+    "sp98_rupture_debut": "2026-12-20T11:58:42+01:00",
+    "sp98_rupture_type": "temporaire",
     "sp95_rupture_debut": "2018-10-09T12:03:38+02:00",
     "sp95_rupture_type": "definitive",
     "e85_rupture_debut": null,
@@ -298,16 +298,16 @@
     "gazole_rupture_debut": "2026-12-19T19:12:39+01:00",
     "gazole_rupture_type": "temporaire",
     "carburants_disponibles": [
-      "E85",
-      "SP98"
+      "E85"
     ],
     "carburants_indisponibles": [
       "Gazole",
       "SP95",
       "GPLc",
-      "E10"
+      "E10",
+      "SP98"
     ],
-    "carburants_rupture_temporaire": "Gazole;E10",
+    "carburants_rupture_temporaire": "Gazole;E10;SP98",
     "carburants_rupture_definitive": "SP95;GPLc",
     "horaires_automate_24_24": "Non",
     "services_service": [
@@ -336,28 +336,28 @@
     "ville": "Belfort",
     "horaires": "{\"@automate-24-24\": \"\", \"jour\": [{\"@id\": \"1\", \"@nom\": \"Lundi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"2\", \"@nom\": \"Mardi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"3\", \"@nom\": \"Mercredi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"4\", \"@nom\": \"Jeudi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"5\", \"@nom\": \"Vendredi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"6\", \"@nom\": \"Samedi\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"07.00\", \"@fermeture\": \"19.00\"}}, {\"@id\": \"7\", \"@nom\": \"Dimanche\", \"@ferme\": \"\", \"horaire\": {\"@ouverture\": \"08.00\", \"@fermeture\": \"18.00\"}}]}",
     "services": "{\"service\": [\"Wifi\", \"Boutique alimentaire\", \"Boutique non alimentaire\", \"Carburant additivé\", \"Toilettes publiques\", \"Vente de gaz domestique (Butane, Propane)\", \"Station de gonflage\"]}",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-20 00:01:00\", \"@valeur\": \"1.988\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-20 00:01:00\", \"@valeur\": \"0.952\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-20 00:01:00\", \"@valeur\": \"1.959\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-20 00:01:00\", \"@valeur\": \"1.990\"}]",
-    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2026-09-04 11:36:51\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2026-12-19 13:20:42\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-21 00:01:00\", \"@valeur\": \"1.988\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-21 00:01:00\", \"@valeur\": \"0.952\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-21 00:01:00\", \"@valeur\": \"1.959\"}]",
+    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2026-09-04 11:36:51\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2026-12-19 13:20:42\", \"@fin\": \"\", \"@type\": \"temporaire\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@debut\": \"2026-12-20 12:07:48\", \"@fin\": \"\", \"@type\": \"temporaire\"}]",
     "geom": {
       "lon": 6.867,
       "lat": 47.631
     },
-    "gazole_maj": "2026-12-20T01:01:00+01:00",
+    "gazole_maj": "2026-12-21T01:01:00+01:00",
     "gazole_prix": 1.988,
     "sp95_maj": null,
     "sp95_prix": null,
-    "e85_maj": "2026-12-20T01:01:00+01:00",
+    "e85_maj": "2026-12-21T01:01:00+01:00",
     "e85_prix": 0.952,
     "gplc_maj": null,
     "gplc_prix": null,
-    "e10_maj": "2026-12-20T01:01:00+01:00",
+    "e10_maj": "2026-12-21T01:01:00+01:00",
     "e10_prix": 1.959,
-    "sp98_maj": "2026-12-20T01:01:00+01:00",
-    "sp98_prix": 1.99,
+    "sp98_maj": null,
+    "sp98_prix": null,
     "e10_rupture_debut": null,
     "e10_rupture_type": null,
-    "sp98_rupture_debut": null,
-    "sp98_rupture_type": null,
+    "sp98_rupture_debut": "2026-12-20T13:07:48+01:00",
+    "sp98_rupture_type": "temporaire",
     "sp95_rupture_debut": "2026-09-04T13:36:51+02:00",
     "sp95_rupture_type": "temporaire",
     "e85_rupture_debut": null,
@@ -369,14 +369,14 @@
     "carburants_disponibles": [
       "Gazole",
       "E85",
-      "E10",
-      "SP98"
+      "E10"
     ],
     "carburants_indisponibles": [
       "SP95",
-      "GPLc"
+      "GPLc",
+      "SP98"
     ],
-    "carburants_rupture_temporaire": "SP95;GPLc",
+    "carburants_rupture_temporaire": "SP95;GPLc;SP98",
     "carburants_rupture_definitive": null,
     "horaires_automate_24_24": "Non",
     "services_service": [
