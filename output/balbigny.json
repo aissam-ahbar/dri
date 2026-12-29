@@ -9,14 +9,14 @@
     "ville": "Balbigny",
     "horaires": null,
     "services": "{\"service\": \"Vente de gaz domestique (Butane, Propane)\"}",
-    "prix": "[{\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-23 08:36:06\", \"@valeur\": \"0.839\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-23 08:36:06\", \"@valeur\": \"1.975\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-14 06:23:48\", \"@valeur\": \"2.039\"}]",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-28 08:52:12\", \"@valeur\": \"1.975\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-23 08:36:06\", \"@valeur\": \"0.839\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-23 08:36:06\", \"@valeur\": \"1.975\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-14 06:23:48\", \"@valeur\": \"2.039\"}]",
     "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2018-01-04 11:19:49\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@debut\": \"2018-01-04 11:19:49\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
     "geom": {
       "lon": 4.17881,
       "lat": 45.82078
     },
-    "gazole_maj": null,
-    "gazole_prix": null,
+    "gazole_maj": "2026-12-28T09:52:12+01:00",
+    "gazole_prix": 1.975,
     "sp95_maj": null,
     "sp95_prix": null,
     "e85_maj": "2026-12-23T09:36:06+01:00",
@@ -40,12 +40,12 @@
     "gazole_rupture_debut": null,
     "gazole_rupture_type": null,
     "carburants_disponibles": [
+      "Gazole",
       "E85",
       "E10",
       "SP98"
     ],
     "carburants_indisponibles": [
-      "Gazole",
       "SP95",
       "GPLc"
     ],
