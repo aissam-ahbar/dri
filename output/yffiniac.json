@@ -76,8 +76,8 @@
     "ville": "Yffiniac",
     "horaires": null,
     "services": "{\"service\": [\"DAB (Distributeur automatique de billets)\", \"Toilettes publiques\", \"Espace bébé\", \"Relais colis\", \"Boutique alimentaire\", \"Restauration à emporter\", \"Restauration sur place\", \"Bar\", \"Vente de gaz domestique (Butane, Propane)\", \"Vente de pétrole lampant\", \"Station de gonflage\", \"Lavage automatique\", \"Lavage manuel\", \"Location de véhicule\"]}",
-    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-28 08:30:00\", \"@valeur\": \"1.892\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@maj\": \"2026-12-28 15:29:51\", \"@valeur\": \"0.969\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-22 08:30:00\", \"@valeur\": \"1.849\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-15 09:15:14\", \"@valeur\": \"1.948\"}]",
-    "rupture": "[{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2017-11-07 09:20:17\", \"@fin\": \"\", \"@type\": \"definitive\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@debut\": \"2026-12-28 18:00:05\", \"@fin\": \"\", \"@type\": \"definitive\"}]",
+    "prix": "[{\"@nom\": \"Gazole\", \"@id\": \"1\", \"@maj\": \"2026-12-28 08:30:00\", \"@valeur\": \"1.892\"}, {\"@nom\": \"E85\", \"@id\": \"3\", \"@maj\": \"2026-12-30 10:01:32\", \"@valeur\": \"0.899\"}, {\"@nom\": \"GPLc\", \"@id\": \"4\", \"@maj\": \"2026-12-28 15:29:51\", \"@valeur\": \"0.969\"}, {\"@nom\": \"E10\", \"@id\": \"5\", \"@maj\": \"2026-12-22 08:30:00\", \"@valeur\": \"1.849\"}, {\"@nom\": \"SP98\", \"@id\": \"6\", \"@maj\": \"2026-12-15 09:15:14\", \"@valeur\": \"1.948\"}]",
+    "rupture": "{\"@nom\": \"SP95\", \"@id\": \"2\", \"@debut\": \"2017-11-07 09:20:17\", \"@fin\": \"\", \"@type\": \"definitive\"}",
     "geom": {
       "lon": -2.67378,
       "lat": 48.481
@@ -86,8 +86,8 @@
     "gazole_prix": 1.892,
     "sp95_maj": null,
     "sp95_prix": null,
-    "e85_maj": null,
-    "e85_prix": null,
+    "e85_maj": "2026-12-30T11:01:32+01:00",
+    "e85_prix": 0.899,
     "gplc_maj": "2026-12-28T16:29:51+01:00",
     "gplc_prix": 0.969,
     "e10_maj": "2026-12-22T09:30:00+01:00",
@@ -100,24 +100,24 @@
     "sp98_rupture_type": null,
     "sp95_rupture_debut": "2017-11-07T10:20:17+01:00",
     "sp95_rupture_type": "definitive",
-    "e85_rupture_debut": "2026-12-28T19:00:05+01:00",
-    "e85_rupture_type": "definitive",
+    "e85_rupture_debut": null,
+    "e85_rupture_type": null,
     "gplc_rupture_debut": null,
     "gplc_rupture_type": null,
     "gazole_rupture_debut": null,
     "gazole_rupture_type": null,
     "carburants_disponibles": [
       "Gazole",
+      "E85",
       "GPLc",
       "E10",
       "SP98"
     ],
     "carburants_indisponibles": [
-      "SP95",
-      "E85"
+      "SP95"
     ],
     "carburants_rupture_temporaire": null,
-    "carburants_rupture_definitive": "SP95;E85",
+    "carburants_rupture_definitive": "SP95",
     "horaires_automate_24_24": "Non",
     "services_service": [
       "DAB (Distributeur automatique de billets)",
